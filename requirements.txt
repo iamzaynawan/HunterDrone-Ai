@@ -1,0 +1,5 @@
+ultralytics==8.0.196
+opencv-python
+pyserial
+torch
+numpy
